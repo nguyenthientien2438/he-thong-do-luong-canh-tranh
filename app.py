@@ -166,9 +166,9 @@ with tab1:
     st.markdown("### Bảng dữ liệu sau khi xử lý và tính chênh lệch (theo sản phẩm)")
     display_cols = [
         'product_id', 'product_category_name', 'qty',
-        'unit_price', 'avg_comp_price', 'price_diff',
-        'freight_price', 'avg_comp_freight', 'freight_diff',
-        'product_score', 'avg_comp_score', 'score_diff'
+        'unit_price', 'comp_1', 'comp_2', 'comp_3', 'avg_comp_price', 'price_diff',
+        'freight_price', 'fp1', 'fp2', 'fp3', 'avg_comp_freight', 'freight_diff',
+        'product_score', 'ps1', 'ps2', 'ps3', 'avg_comp_score', 'score_diff'
     ]
     st.dataframe(prod_df[display_cols].round(2), use_container_width=True)
 
